@@ -23,7 +23,9 @@ Alongside environmental science, I am also pursuing astrobiology as a developing
 
 ## Research Interests
 
-**Environmental Science · Ecology · Phenology · Remote Sensing · Climate · Vegetation · Astrobiology · Planetary Environments · Biosignatures**
+**Terrestrial Remote Sensing · Vegetation/Flowering Phenology · Climate · Planetary Environments · Temporal Biosignatures**
+
+Explore my [Projects](https://jjyeh23.github.io/projects/) to see my thesis and geospatial workflows, or view my full education and technical toolkit on my CV (coming soon).
 
 ---
 
