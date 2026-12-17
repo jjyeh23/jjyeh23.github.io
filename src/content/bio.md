@@ -1,32 +1,25 @@
 ---
 name: "Jin Jyh Yeh"
 avatar: ""
-shortBio: "Master's student and environmental scientist investigating vegetation response to environmental change through satellite and remote sensing observations. Emerging interests in astrobiology and planetary environments"
-institution: "University of Washington"
+shortBio: "Remote sensing & geospatial scientist blending terrestrial phenology, physics, and astrobiology to quantify living systems from orbit."
+institution: "University of Washington | Seattle, WA"
 ---
 
-Hello! I am a Master’s student in the School of Environmental and Forest Sciences (SEFS) and the Astrobiology Program (UWAB) at the University of Washington. I am combining plant ecology and astrobiology in the [Remote Sensing and Geospatial Analysis Laboratory](https://sites.uw.edu/rsgal/), studying dynamic landscape change with a focus on wildflower ecosystems in extreme climate conditions.
+Hello! I am a **Remote Sensing & Ecological Data Scientist** focusing on using satellite spectroscopy and time-series modeling to quantify living systems on Earth.
 
-My work sits at the intersection of **environmental science**, **ecology**, and **astrobiology**.
+My work sits at the intersection of **terrestrial phenology**, **physics**, and **astrobiology**.
 
 ## My Background
 
-My primary background is in geophysics and planetary science, earning my Bachelor of Science degree at the University of Washington with a major in Earth and Space Sciences and a minor in Physics. Overall, my interdisciplinary background encourages me to explore dynamic changes both on Earth and beyond.
+My interdisciplinary background encourages me to explore natural systems both on Earth and beyond. I earned my BS in Earth and Space Sciences (Physics track) with a Minor in Physics at the University of Washington (UW), building up a foundation of electromagnetism, geophysics, and planetary science.
+
+Applying these physical principles directly to living landscapes, I recently completed my MS in Environmental and Forest Sciences alongside a Graduate Certificate in Astrobiology at UW in the [Remote Sensing and Geospatial Analysis Laboratory](https://sites.uw.edu/rsgal/), studying dynamic landscape change with a focus on wildflower ecosystems in extreme climate conditions.
 
 ## Current Work
 
-My current research focuses on **wildflower phenology under changing climate conditions**. I am investigating how climate influences the timing of vegetation processes, and how remote sensing can help us observe these phenomena through space and time.
+My current research focuses on **wildflower phenology under changing contemporary and non-contemporary climate regimes**. I am investigating how climatic and geophysical stressors influence the timing of vegetation and flowering processes, and how remote sensing can help us observe these phenomena through space and time.
 
-My interests include:
-- **Environmental change** and vegetation response
-- **Wildflower phenology** and seasonal biological processes
-- **Remote sensing** and Earth observation
-- **Climate and vegetation relationships**
-- **Spectral signatures of vegetation**
-
-## Astrobiology & Planetary Environments
-
-Alongside environmental science, I am also pursuing **astrobiology** as a developing direction of my research, exploring how Earth-based and remotely-sensed ecological processes might translate to planetary environments. In particular, I am interested in understanding how life interacts with changing environments and what that might look like elsewhere.
+Alongside environmental science, I am also pursuing astrobiology as a developing direction of my research, exploring how Earth-based and remotely-sensed ecological processes might translate to planetary environments. In particular, I am interested in understanding how life interacts with changing environments and what that might look like elsewhere.
 
 ## Research Interests
 
