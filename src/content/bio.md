@@ -2,7 +2,7 @@
 name: "Jin Jyh Yeh"
 avatar: ""
 shortBio: "Remote sensing & geospatial scientist blending terrestrial phenology, physics, and astrobiology to quantify living systems from orbit."
-institution: "University of Washington | Seattle, WA"
+institution: "University of Washington"
 ---
 
 Hello! I am a **Remote Sensing & Ecological Data Scientist** focusing on using satellite spectroscopy and time-series modeling to quantify living systems on Earth.
